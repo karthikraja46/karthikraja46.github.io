@@ -46,7 +46,7 @@ export function Nav() {
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
         <a href="#top" className="flex min-h-11 items-center gap-2 font-mono text-sm font-semibold text-[var(--color-text)]">
           <Terminal className="h-4 w-4 text-[var(--color-accent)]" aria-hidden="true" />
-          karthik<span className="text-[var(--color-accent)]">@</span>qa
+          kr<span className="text-[var(--color-accent)]">.</span>qa
         </a>
 
         <ul className="hidden items-center gap-7 md:flex">

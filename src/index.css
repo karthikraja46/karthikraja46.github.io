@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
 @theme {
-  /* Color tokens — CI/pipeline inspired dark palette */
-  --color-bg: #0a0e13;
-  --color-bg-raised: #10161f;
-  --color-surface: #131a24;
-  --color-surface-hover: #171f2b;
-  --color-border: #1f2a38;
-  --color-border-soft: #1a232f;
+  --color-bg: #0b0d10;
+  --color-bg-raised: #101318;
+  --color-surface: #12161b;
+  --color-surface-hover: #181d23;
+  --color-border: #252b32;
+  --color-border-soft: #1d2228;
 
-  --color-text: #e7edf3;
-  --color-text-muted: #93a1b2;
-  --color-text-faint: #718096;
+  --color-text: #f1f0e9;
+  --color-text-muted: #b2b4b0;
+  --color-text-faint: #777d82;
 
-  --color-accent: #3ed598;
-  --color-accent-dim: #2a9c6e;
-  --color-accent-soft: #123324;
+  --color-accent: #a8e063;
+  --color-accent-bright: #baf57a;
+  --color-accent-dim: #78ad45;
+  --color-accent-soft: #1b2615;
 
-  --color-amber: #f5a623;
-  --color-amber-soft: #2e2413;
+  --color-amber: #e8c66b;
+  --color-amber-soft: #292414;
 
-  --color-red: #ff6b5e;
+  --color-red: #ef7769;
 
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
@@ -45,10 +45,10 @@
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     background-image:
-      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(62, 213, 152, 0.08), transparent),
-      linear-gradient(rgba(26, 35, 47, 0.62) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(26, 35, 47, 0.62) 1px, transparent 1px);
-    background-size: auto, 56px 56px, 56px 56px;
+      radial-gradient(ellipse 58% 42% at 74% 8%, rgba(168, 224, 99, 0.055), transparent),
+      linear-gradient(rgba(37, 43, 50, 0.24) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(37, 43, 50, 0.24) 1px, transparent 1px);
+    background-size: auto, 64px 64px, 64px 64px;
     background-position: 0 0, 0 0, 0 0;
   }
 

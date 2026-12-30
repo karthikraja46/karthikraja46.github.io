@@ -8,7 +8,8 @@ export function Projects() {
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           number="07"
-          title="Selected Work"
+          eyebrow="Selected work"
+          title="Frameworks designed to survive release pressure."
           description="A few examples of how I approach automation, testing, and CI/CD integration."
         />
 

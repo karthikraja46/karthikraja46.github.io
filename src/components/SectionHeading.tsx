@@ -10,19 +10,12 @@ type SectionHeadingProps = {
 
 export function SectionHeading({ eyebrow, number, title, description, align = "left" }: SectionHeadingProps) {
   return (
-    <div className={`mb-12 ${align === "center" ? "text-center" : ""}`}>
-      {number && (
-        <p className="mb-3 text-4xl font-bold text-[var(--color-accent)] sm:text-5xl">
-          {number}
-        </p>
-      )}
-      {eyebrow && (
-        <p className="mb-3 font-mono text-sm text-[var(--color-accent)]">
-          <span className="text-[var(--color-text-faint)]">// </span>
-          {eyebrow}
-        </p>
-      )}
-      <h2 className="text-3xl font-bold tracking-tight text-[var(--color-text)] sm:text-4xl">{title}</h2>
+    <div className={`mb-10 ${align === "center" ? "mx-auto text-center" : ""}`}>
+      <p className="mb-4 font-mono text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-accent)]">
+        {number && <span className="mr-3 text-[var(--color-text-faint)]">{number}</span>}
+        {eyebrow || "Selected section"}
+      </p>
+      <h2 className="max-w-3xl text-3xl font-bold leading-[1.08] tracking-[-0.035em] text-[var(--color-text)] sm:text-5xl">{title}</h2>
       {description && (
         <p className={`mt-4 text-base font-sans leading-relaxed text-[var(--color-text-muted)] ${align === "center" ? "max-w-2xl mx-auto" : "max-w-2xl"}`}>
           {description}

@@ -14,13 +14,13 @@ export function ProjectCard({ project }: { project: Project }) {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="flex flex-col rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] p-6 transition-colors hover:border-[var(--color-accent)]/40">
+    <article className="group flex flex-col border-t-2 border-[var(--color-border)] bg-[var(--color-bg-raised)] px-6 py-7 transition-colors hover:border-[var(--color-accent)] sm:px-7">
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="font-mono text-xs uppercase tracking-wide text-[var(--color-text-faint)]">{project.tag}</p>
-          <h3 className="mt-1.5 font-mono text-lg font-semibold text-[var(--color-text)]">{project.title}</h3>
+          <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--color-accent)]">{project.tag}</p>
+          <h3 className="mt-3 max-w-md text-2xl font-bold leading-tight tracking-tight text-[var(--color-text)]">{project.title}</h3>
         </div>
-        <span className="shrink-0 rounded border border-[var(--color-border)] px-2 py-1 font-mono text-[10px] text-[var(--color-accent)]">
+        <span className="shrink-0 font-mono text-[10px] uppercase tracking-wider text-[var(--color-text-faint)]">
           {STATUS_LABEL[project.status]}
         </span>
       </div>
@@ -88,6 +88,6 @@ export function ProjectCard({ project }: { project: Project }) {
           </a>
         )}
       </div>
-    </div>
+    </article>
   );
 }

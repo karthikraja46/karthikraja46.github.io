@@ -6,23 +6,23 @@ import { profile } from "../data/profile";
 
 export function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden px-5 pb-20 pt-32 sm:px-8 sm:pt-40">
-      <div className="mx-auto grid min-w-0 max-w-6xl grid-cols-1 gap-14 lg:grid-cols-2">
+    <section id="top" className="relative overflow-hidden px-5 pb-24 pt-32 sm:px-8 sm:pt-40">
+      <div className="mx-auto grid min-w-0 max-w-6xl grid-cols-1 items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
         <div className="animate-rise min-w-0 flex flex-col justify-center">
-          <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-[var(--color-border)] bg-[var(--color-bg-raised)] px-3 py-1 font-mono text-xs text-[var(--color-accent)]">
+          <div className="mb-7 inline-flex w-fit items-center gap-2 border-l-2 border-[var(--color-accent)] pl-3 font-mono text-xs uppercase tracking-[0.14em] text-[var(--color-text-muted)]">
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[var(--color-accent)]" />
             SDET • Test Automation Engineer
           </div>
 
-          <h1 className="w-full max-w-full break-words font-sans text-4xl font-bold leading-tight tracking-tight text-[var(--color-text)] sm:text-5xl lg:text-6xl">
-            {profile.name}
+          <h1 className="w-full max-w-full text-5xl font-bold leading-[0.95] tracking-[-0.055em] text-[var(--color-text)] sm:text-6xl lg:text-[78px]">
+            I build test automation.
           </h1>
 
-          <h2 className="mt-4 w-full max-w-full font-sans text-2xl font-semibold leading-snug text-[var(--color-text-muted)] sm:text-3xl">
-            {profile.tagline}
+          <h2 className="mt-5 w-full max-w-full text-2xl font-medium leading-snug text-[var(--color-accent)] sm:text-3xl">
+            So releases fail less often.
           </h2>
 
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-[var(--color-text-muted)] sm:text-lg">
+          <p className="mt-6 max-w-xl text-base leading-7 text-[var(--color-text-muted)] sm:text-lg">
             {profile.mission}
           </p>
 
@@ -53,6 +53,20 @@ export function Hero() {
         <div className="animate-rise [animation-delay:150ms]">
           <PipelineConsole />
         </div>
+      </div>
+
+      <div className="mx-auto mt-16 grid max-w-6xl grid-cols-2 border-y border-[var(--color-border)] md:grid-cols-4">
+        {[
+          ["40%", "fewer false positives"],
+          ["25%", "fewer release regressions"],
+          ["15+", "REST endpoints automated"],
+          ["CI/CD", "release feedback loop"],
+        ].map(([value, label], index) => (
+          <div key={label} className={`py-5 ${index > 0 ? "border-l border-[var(--color-border)] pl-5" : ""} ${index > 1 ? "border-t md:border-t-0" : ""}`}>
+            <p className="text-2xl font-bold tracking-tight text-[var(--color-text)] sm:text-3xl">{value}</p>
+            <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--color-text-faint)] sm:text-xs">{label}</p>
+          </div>
+        ))}
       </div>
     </section>
   );

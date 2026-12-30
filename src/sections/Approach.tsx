@@ -32,7 +32,7 @@ export function Approach() {
   return (
     <section id="approach" className="relative px-5 py-20 sm:px-8 sm:py-28">
       <div className="mx-auto max-w-6xl">
-        <SectionHeading number="10" title="My Automation Approach" description="Test automation is a process. I don't just write tests. I build strategies." />
+        <SectionHeading number="10" eyebrow="Automation approach" title="A disciplined path from risk to signal." description="Test automation is a process. I don't just write tests. I build strategies." />
 
         <div className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
           {approaches.map((approach) => (

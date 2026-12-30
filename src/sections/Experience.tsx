@@ -9,7 +9,8 @@ export function Experience() {
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           number="05"
-          title="Experience"
+          eyebrow="Experience"
+          title="Quality work across the delivery stack."
           description="Each role built deeper expertise — from writing test cases, to owning automation, to building CI/CD infrastructure."
         />
 

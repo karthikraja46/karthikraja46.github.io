@@ -8,11 +8,12 @@ export function Skills() {
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           number="03"
-          title="Expertise"
+          eyebrow="Expertise"
+          title="The toolkit follows the problem."
           description="Automation from different perspectives — from E2E and API testing to CI/CD integration and infrastructure."
         />
 
-        <div className="mt-16 grid gap-12 sm:grid-cols-2">
+        <div className="mt-16 grid gap-x-12 gap-y-10 sm:grid-cols-2">
           {skillGroups.map((group, index) => (
             <div key={group.id} className="group">
               <div className="mb-3 flex items-start gap-3">

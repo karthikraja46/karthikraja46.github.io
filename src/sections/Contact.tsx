@@ -22,7 +22,8 @@ export function Contact() {
         <SectionHeading
           align="center"
           number="11"
-          title="Let's Connect"
+          eyebrow="Contact"
+          title="Let's make the next release more predictable."
           description="I'm always interested in discussing test automation, CI/CD integration, quality engineering, and new opportunities."
         />
 

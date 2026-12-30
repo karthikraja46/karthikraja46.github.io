@@ -15,7 +15,8 @@ export function Learning() {
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           number="08"
-          title="Learning & Growing"
+          eyebrow="Learning"
+          title="Always extending the engineering surface."
           description="Building expertise in automation, from Playwright and TypeScript to AI-assisted test automation and infrastructure fundamentals."
         />
 

@@ -18,7 +18,8 @@ export function About() {
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           number="02"
-          title="A Little About Me"
+          eyebrow="What I build"
+          title="Reliable coverage behind every release."
           description={summaryParts.map((part, index) =>
             HIGHLIGHTED_KEYWORDS.has(part) ? (
               <span

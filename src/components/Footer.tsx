@@ -16,7 +16,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 sm:flex-row">
         <a href="#top" className="flex items-center gap-2 font-mono text-sm font-semibold text-[var(--color-text)]">
           <Terminal className="h-4 w-4 text-[var(--color-accent)]" />
-          karthik<span className="text-[var(--color-accent)]">@</span>qa
+          kr<span className="text-[var(--color-accent)]">.</span>qa
         </a>
 
         <ul className="flex flex-wrap items-center justify-center gap-5">
